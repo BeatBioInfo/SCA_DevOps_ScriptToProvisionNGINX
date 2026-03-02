@@ -1,0 +1,4 @@
+.vagrant/
+*.vmdk
+*.vdi
+*.qcow2
